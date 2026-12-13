@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Articles, M. Arsalan Zaki</title>
-<meta name="description" content="Practical articles on using AI in business processes, for finance and business people.">
-<meta property="og:title" content="Articles, M. Arsalan Zaki"><meta property="og:description" content="Practical articles on using AI in business processes, for finance and business people.">
+<meta name="description" content="Practical ways to use AI and automation across a business, with things to try.">
+<meta property="og:title" content="Articles, M. Arsalan Zaki"><meta property="og:description" content="Practical ways to use AI and automation across a business, with things to try.">
 <meta property="og:url" content="https://arsalanzaki.com/articles/">
 
 <link rel="alternate" type="application/atom+xml" title="Articles by M. Arsalan Zaki" href="/articles/feed.xml">
@@ -10,14 +10,40 @@
 <link rel="stylesheet" href="/assets/articles.css">
 </head><body>
 <nav class="w"><a href="/"><b>M. Arsalan Zaki</b></a><span><a href="/articles/">Articles</a> &middot; <a href="/articles/feed.xml">RSS</a></span></nav>
-<main class="t"><h1 class="page">Articles</h1><p class="lead">Practical ways to use AI, for finance and business people.</p>
+
+<link rel="stylesheet" href="/assets/play.css">
+<div class="intro-band"><div class="x"><h1>AI and automation a business can trust</h1><p>What to hand to a rule, what to give to AI and what a person should still decide. Try it.</p></div></div>
+<section id="play" hidden><div class="x">
+<div class="tabs" role="tablist" aria-label="Things to try"><button type="button" role="tab" aria-controls="week" aria-selected="true">What is your week made of?</button><button type="button" role="tab" aria-controls="follow" aria-selected="false">Follow one request</button><button type="button" role="tab" aria-controls="sort" aria-selected="false">Sort the work</button></div>
+<div class="stage" id="week" role="tabpanel"><div class="week"><div><h2>What is your week made of?</h2><p class="lead">Pick your kind of work, then tap the jobs you do.</p><div class="roles"></div><div class="jobs"></div></div>
+<div class="mix"><p class="num" style="color:#B9C6DC">Your mix</p><div class="donut"><div><b class="count">0</b>jobs picked</div></div><p class="key"><span class="rule">Rule <b class="n-rule">0</b></span><span class="ai">AI <b class="n-ai">0</b></span><span class="person">You <b class="n-person">0</b></span></p><p class="verdict" aria-live="polite"></p></div></div></div>
+<div class="stage" id="follow" role="tabpanel" hidden><h2>Follow one request</h2><p class="lead">Pick a piece of work, change what arrives and watch who handles it.</p><div class="flows"></div><div class="options-row" style="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem"><b class="ask"></b><div class="options" style="margin:0"></div></div>
+<div class="floor"><div class="doc"><h3></h3><p class="sub"></p><div class="ln"></div><div class="ln" style="width:70%"></div><p class="amt"></p></div>
+<div class="st ai"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 8l6 18 18 6-18 6-6 18-6-18-18-6 18-6z"/><path d="M50 6l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><p class="num" style="color:inherit">AI</p><h3>Reads it</h3><p class="what"></p></div><div class="st rule"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="6" width="40" height="52" rx="6"/><path d="M20 18h24M22 32h4M38 32h4M22 44h4M38 44h4"/></svg><p class="num" style="color:inherit">A rule</p><h3>Checks</h3><p class="what"></p></div><div class="st person"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="20" r="12"/><path d="M10 56c0-12 10-20 22-20s22 8 22 20"/></svg><p class="num" style="color:inherit">A person</p><h3>Decides</h3><p class="what"></p></div></div>
+<p class="outcome" aria-live="polite"></p></div>
+<div class="stage sorting" id="sort" role="tabpanel" hidden><h2>Sort the work</h2><p class="lead">Nine jobs from across a business. Send each one to the right place.</p>
+<div class="desk"><div class="slip"><p class="num"></p><p class="task"></p></div></div>
+<div class="bins"><button type="button" class="bin rule" data-a="rule"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="6" width="40" height="52" rx="6"/><path d="M20 18h24M22 32h4M38 32h4M22 44h4M38 44h4"/></svg><b>A rule</b><span><i>0</i> sorted</span></button><button type="button" class="bin ai" data-a="ai"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 8l6 18 18 6-18 6-6 18-6-18-18-6 18-6z"/><path d="M50 6l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><b>AI</b><span><i>0</i> sorted</span></button><button type="button" class="bin person" data-a="person"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="20" r="12"/><path d="M10 56c0-12 10-20 22-20s22 8 22 20"/></svg><b>A person</b><span><i>0</i> sorted</span></button></div>
+<p class="msg" aria-live="polite"></p><button type="button" class="again" hidden>Play again</button></div>
+<p class="eg">The examples here are made up.</p>
+</div></section>
+<main class="x">
 <div id="search"></div>
-<p class="chips dark"><a href="/articles/topics/choosing-the-right-tool.html">Choosing the right tool</a><a href="/articles/topics/human-sign-off.html">Human sign-off</a><a href="/articles/topics/process-automation.html">Process automation</a></p>
-<div class="card"><h2><a href="/articles/rules-ai-or-a-person.html">Rules, AI or a person: how to choose</a></h2><p class="meta">December 2026</p><p>A quick way to decide whether a process step needs a rule, AI or a person.</p></div>
+
+<h2 class="sec">How to decide and control</h2>
+<a class="post big" href="/articles/rules-ai-or-a-person.html"><div class="txt">
+<p class="meta">Latest &middot; December 2026 &middot; 1 min read</p>
+<h2>Rules, AI or a person: how to choose</h2><p class="lede">&ldquo;I had AI doing a job a simple rule could do.&rdquo;</p><p>A quick way to decide whether a process step needs a rule, AI or a person.</p><p class="tags"><span>Choosing the right tool</span><span>Process automation</span><span>Human sign-off</span></p><p class="go">Read the article &rarr;</p></div>
+<div class="pic"><div class="rows"><div class="rule"><span class="k">RULE</span><p>Same input, same answer?</p></div><div class="ai"><span class="k">AI</span><p>Messy input, checkable answer?</p></div><div class="person"><span class="k">PERSON</span><p>Someone must answer for it?</p></div></div></div></a>
+
+<h2 class="sec">Browse by topic</h2><div class="topics">
+<a class="topic" href="/articles/topics/choosing-the-right-tool.html"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58V34M32 34L14 16M32 34l18-18M32 34V8"/><path d="M14 27V16h11M39 16h11v11M24 15l8-8 8 8"/></svg><span><b>Choosing the right tool</b>1 article &rarr;</span></a><a class="topic" href="/articles/topics/human-sign-off.html"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="18" r="10"/><path d="M6 52c0-11 8-18 18-18 5 0 9 1.500 12 5M36 48l8 8 15-16"/></svg><span><b>Human sign-off</b>1 article &rarr;</span></a><a class="topic" href="/articles/topics/process-automation.html"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="8" width="20" height="16" rx="3"/><rect x="38" y="40" width="20" height="16" rx="3"/><path d="M26 16h22v18M42 28l6 7 6-7M38 48H16V30M10 36l6-7 6 7"/></svg><span><b>Process automation</b>1 article &rarr;</span></a>
+</div>
 </main>
 <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>new PagefindUI({ element: "#search", showSubResults: true, showImages: false });</script>
+<script src="/assets/play.js" defer></script>
 
 <footer class="w"><p><em>M. Arsalan Zaki is a Chartered Accountant who automates business processes with AI, rules and human sign-off. Views are my own.</em></p><p>&copy; 2026 M. Arsalan Zaki &middot; <a href="/privacy-website.html">Website privacy</a></p></footer>
 <script src="/assets/analytics.js" defer></script><script src="/assets/reading.js" defer></script>
