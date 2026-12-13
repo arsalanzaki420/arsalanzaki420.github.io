@@ -1,6 +1,56 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}</style><title>Homeserver Drive Access</title></head><body>
-<h1>Homeserver Drive Access</h1>
-<p>Homeserver Drive Access is a private application used only by its owner to connect his own home server to his own Google Drive (file sync with the open-source tool rclone). It is not offered to the public.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</body></html>
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsalan Zaki, Chartered Accountant</title>
+<meta name="description" content="Chartered Accountant who automates business processes with AI, rules and human sign-off.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600&family=Source+Code+Pro:wght@500&display=swap">
+<style>:root{--bg:#f7f8fa;--panel:#ffffff;--ink:#0b1f3a;--muted:#4d5b70;--line:#d5dbe4;--accent:#163a6b;--on:#ffffff;--rule:#0f6e63;--ai:#6b3fa0;--person:#9a5200;--r:10px;--display:"Source Serif 4",Georgia,serif;--body:"Source Sans 3",system-ui,sans-serif;--mono:"Source Code Pro",monospace;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.6 var(--body)}
+a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:70rem;margin:0 auto;padding-left:1.25rem;padding-right:1.25rem}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.5rem;padding-top:1rem;padding-bottom:1rem}
+nav b{font:700 1.05rem var(--display)}nav div{display:flex;gap:1.1rem;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.9rem}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h2{font-size:1.8rem;margin-bottom:.5rem}h3{font-size:1.08rem;margin-bottom:.4rem}p{margin:0 0 .8rem}
+section{padding-top:3.5rem}.sub{color:var(--muted);max-width:40rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:1.4rem 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem}.card p{color:var(--muted);font-size:.95rem;margin:0}
+.st{display:inline-block;font:500 .68rem var(--mono);text-transform:uppercase;border:1px solid currentColor;padding:.1rem .45rem;margin-bottom:.7rem}.st.done{color:var(--accent)}.st.next{color:var(--muted);border-style:dashed}
+.soon{border:1px dashed var(--line);border-radius:var(--r);padding:1rem 1.2rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1.6fr;gap:2rem}.pull{font:600 1.25rem/1.4 var(--display);border-left:3px solid var(--accent);padding-left:1rem;margin-top:1.4rem}
+.roles{list-style:none;padding:0;margin:1.2rem 0 0}.roles li{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.when{font:500 .8rem/1.8 var(--mono);color:var(--muted)}.org{font-weight:400;color:var(--muted)}.org::before{content:"\00b7  "}.roles p{margin:0;color:var(--muted)}
+.quals{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.quals li{border-top:3px solid var(--accent);background:var(--panel);padding:.9rem 1rem}.quals span{display:block;color:var(--muted);font-size:.85rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:.75rem 1.2rem;border-radius:var(--r);text-decoration:none;font-weight:600}
+footer{padding-top:3rem;padding-bottom:2rem;color:var(--muted);font-size:.82rem}
+@media (max-width:44rem){.two,.roles li{grid-template-columns:1fr;gap:.4rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+body{background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+.hero{padding-top:2.5rem}.hero h1{font-size:clamp(1.8rem,4vw,3rem);max-width:24ch}.hero>p{max-width:40rem;margin-top:1rem;color:var(--muted)}
+.flow{list-style:none;padding:0;margin:2rem 0 .6rem;display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem}
+.node{position:relative;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--k);border-radius:var(--r);padding:.8rem;box-shadow:0 6px 18px #1b2a5a12;animation:glow 6s calc(var(--i)*1s) infinite}
+.node:not(:last-child)::after{content:"";position:absolute;right:-1.1rem;top:50%;width:1.1rem;border-top:2px dashed var(--accent)}
+.node em{font:500 .68rem var(--mono);font-style:normal;text-transform:uppercase;color:var(--k)}.node b{display:block;font:700 .95rem/1.25 var(--display);margin:.3rem 0}.node span{font-size:.8rem;color:var(--muted);display:block;line-height:1.4}
+.in{--k:var(--muted)}.ai{--k:var(--ai)}.rule{--k:var(--rule)}.person{--k:var(--person)}
+@keyframes glow{0%,14%{box-shadow:0 0 0 3px var(--k)}20%,100%{box-shadow:0 6px 18px #1b2a5a12}}
+.cap{font:500 .75rem var(--mono);color:var(--muted)}
+@media (max-width:60rem){.flow{grid-template-columns:1fr;gap:1.1rem}.node:not(:last-child)::after{right:auto;left:1.5rem;top:100%;width:0;height:1.1rem;border-top:0;border-left:2px dashed var(--accent)}}</style></head><body>
+<nav class="wrap"><b>Arsalan Zaki</b><div><a href="#work">Work</a><a href="#about">Direction</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<header class="wrap hero"><h1>Chartered Accountant who automates business processes with AI, rules and human sign-off.</h1><p>The same pattern fits supplier payments, month-end, records and payroll. Finance and controls are my edge, so every step leaves a trail.</p><ol class="flow"><li class="node in" style="--i:0"><em>Input</em><b>Request</b><span>An invoice, form or email</span></li><li class="node in" style="--i:1"><em>Input</em><b>Policy</b><span>Agreed terms and rules</span></li><li class="node ai" style="--i:2"><em>AI</em><b>Read it</b><span>Pulls out what matters, with its source</span></li><li class="node rule" style="--i:3"><em>Rules</em><b>Calculate</b><span>Same inputs, same answer</span></li><li class="node rule" style="--i:4"><em>Rules</em><b>Check</b><span>Result against policy</span></li><li class="node person" style="--i:5"><em>Person</em><b>Sign off</b><span>Exceptions and approval</span></li></ol><p class="cap">How I split a process between AI, rules and a person. An illustration of the design, not a live system.</p></header>
+<main>
+<section id="work" class="wrap"><h2>Processes I automate</h2>
+<p class="sub">Finance and controls are my edge. More than ten automations delivered so far; one received the best workflow award in an internal automation sprint.</p>
+<div class="cards"><article class="card"><span class="st done">Built</span><h3>Buying and paying suppliers</h3><p>Invoice runs, supplier fee checks, recalculation, reconciliation and purchasing entry. AI-assisted invoice validation is in progress, not live.</p></article><article class="card"><span class="st done">Built</span><h3>Month-end and reporting</h3><p>Report emails with approval before sending, and early warning on unusual usage.</p></article><article class="card"><span class="st done">Built</span><h3>Billing, asset and records pipelines</h3><p>Capture, checking and filing of billing, reference and asset record files.</p></article><article class="card"><span class="st next">Next</span><h3>Payroll</h3><p>A practice build on made-up data: exceptions, approvals and an audit trail.</p></article></div>
+<p class="soon"><b>First case study, coming:</b> a process mapped and automated on made-up data, with before and after, why rules, AI or a person, and the tests that failed.</p></section>
+<section id="about" class="wrap two"><h2>Where I am heading</h2><div>
+<p>For 15+ years I have worked in commercial finance, assurance, reporting and ERP implementation, across telecommunications, facilities management and professional services.</p>
+<p>I am now building towards business process automation and AI orchestration: mapping a process end to end, deciding which steps suit rules, AI or a person, and testing each step before it is trusted.</p>
+<p class="pull">The hard part is agreeing the rules, the exceptions and who signs off.</p></div></section>
+<section id="experience" class="wrap"><h2>Experience</h2><ol class="roles"><li><span class="when">2019 to now</span><div><h3>Lead Commercial Analyst <span class="org">nbn</span></h3><p>Commercial validation and financial assurance for a large national infrastructure portfolio. Leading the design of AI-assisted invoice validation (in progress, not live).</p></div></li><li><span class="when">2025 to now</span><div><h3>Nominee Director <span class="org">IREP Australia Pty Ltd</span></h3><p>Director-level oversight of statutory and compliance obligations. Part-time, alongside my main role.</p></div></li><li><span class="when">2017 to 2019</span><div><h3>Financial Analyst <span class="org">Optus, Sydney</span></h3><p>Rolling forecasts and budgets for mobile leasing portfolios; enterprise agreement validation; Power BI and Python reporting.</p></div></li><li><span class="when">2014 to 2017</span><div><h3>Financial Analyst <span class="org">IREP (client: Nokia), Dubai</span></h3><p>Audit-aligned reporting, commercial reviews and expenditure control for regional asset portfolios.</p></div></li><li><span class="when">2013 to 2014</span><div><h3>Management Accountant <span class="org">Mace, Dubai</span></h3><p>Board performance packs and dashboards that shortened the monthly reporting cycle.</p></div></li><li><span class="when">2011 to 2013</span><div><h3>Assistant Consultant <span class="org">PwC, Pakistan</span></h3><p>Oracle ERP implementation work across three business units.</p></div></li><li><span class="when">2009 to 2011</span><div><h3>Earlier roles <span class="org">Pakistan</span></h3><p>Finance and audit roles.</p></div></li></ol></section>
+<section id="quals" class="wrap"><h2>Qualifications</h2><ul class="quals"><li><b>Chartered Accountant</b><span>CA ANZ</span></li><li><b>Fellow (FCCA)</b><span>ACCA</span></li><li><b>BSc (Hons) Applied Accounting</b><span>Oxford Brookes University</span></li><li><b>PRINCE2 Agile</b><span>Foundation and Practitioner</span></li></ul></section>
+<section id="contact" class="wrap contact"><h2>Contact</h2><p>The best way to reach me is a message on LinkedIn.</p>
+<a class="btn" href="https://linkedin.com/in/arsalanzaki" target="_blank" rel="noopener">LinkedIn: arsalanzaki</a></section>
+<footer class="wrap"><p>&copy; 2026 Arsalan Zaki &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="drive-access.html">Homeserver Drive app</a></p></footer></main>
+<script></script></body></html>
