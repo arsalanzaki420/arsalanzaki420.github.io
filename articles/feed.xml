@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Articles by M. Arsalan Zaki</title>
+<id>https://arsalanzaki.com/articles/</id>
+<link href="https://arsalanzaki.com/articles/feed.xml" rel="self"/>
+<link href="https://arsalanzaki.com/articles/"/>
+<author><name>M. Arsalan Zaki</name></author>
+<updated>2026-12-13T00:00:00.000Z</updated>
+<entry><title>Rules, AI or a person: how to choose</title><id>https://arsalanzaki.com/articles/rules-ai-or-a-person.html</id><link href="https://arsalanzaki.com/articles/rules-ai-or-a-person.html"/><updated>2026-12-13T00:00:00.000Z</updated><summary>A quick way to decide whether a process step needs a rule, AI or a person.</summary></entry>
+</feed>

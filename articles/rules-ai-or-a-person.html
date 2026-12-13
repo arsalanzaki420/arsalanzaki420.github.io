@@ -2,49 +2,47 @@
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rules, AI or a person: how to choose</title>
 <meta name="description" content="A quick way to decide whether a process step needs a rule, AI or a person.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600&family=Source+Code+Pro:wght@500&display=swap">
-<style>:root{--bg:#f7f8fa;--panel:#ffffff;--ink:#0b1f3a;--muted:#4d5b70;--line:#d5dbe4;--accent:#163a6b;--on:#ffffff;--rule:#0f6e63;--ai:#6b3fa0;--person:#9a5200;--r:10px;--display:"Source Serif 4",Georgia,serif;--body:"Source Sans 3",system-ui,sans-serif;--mono:"Source Code Pro",monospace;color-scheme:light}
-*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:400 1.125rem/1.65 var(--body)}a{color:var(--accent)}
-.w{max-width:64rem;margin:0 auto;padding-inline:1.25rem}.t{max-width:42rem;margin-inline:auto;padding-inline:1.25rem}
-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding-block:1rem}nav b{font:700 1.05rem var(--display)}
-h1,h2,h3{font-family:var(--display);line-height:1.2;text-wrap:balance}
-header{background:#0B1F3A;color:#fff;padding-block:3rem}header .w{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}
-h1{font-size:clamp(2rem,4.5vw,3.1rem)}.by{color:#B9C6DC;font-size:.9rem;margin-top:.8rem}.hook{font:700 1.45rem/1.35 var(--display);color:#F2B45C;margin-top:1.5rem}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.nums div{border:2px solid #3D5278;border-radius:12px;padding:1rem}.nums span{display:block;color:#B9C6DC;font-size:.85rem}.nums b{font:700 clamp(3rem,7vw,4.6rem)/1.1 var(--display)}.nums .bad{border-color:#F2B45C;color:#F2B45C}.nums p{grid-column:1/-1;font-weight:700}
-article{padding-block:2rem}h2{font-size:1.75rem;margin:2.8rem 0 .9rem}.t p{margin-top:1rem}.t h2{margin-bottom:0}
-.g{display:grid;gap:1rem;margin-top:1.5rem}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:repeat(2,1fr)}.four{grid-template-columns:repeat(4,1fr);gap:2rem}
-.card{background:#fff;border:1px solid var(--line);border-top:8px solid var(--c,#163A6B);border-radius:12px;padding:1.2rem}.card h3{font-size:1.2rem;margin:.6rem 0}
-.k{display:inline-block;background:var(--c);color:#fff;font:600 .8rem var(--mono,monospace);border-radius:6px;padding:.15rem .6rem}.card ul{padding-left:1.1rem}.card li{margin-top:.3rem}.card p{margin-top:.6rem;font-size:1rem}
-.four .card{position:relative}.four .card+.card::before{content:"\2192";position:absolute;left:-1.6rem;top:40%;color:#4D5B70;font-size:1.3rem}
-.rule{--c:#0F6E63}.ai{--c:#6B3FA0}.person{--c:#9A5200}
-.try{background:#0B1F3A;color:#fff;border-radius:14px;padding:1.6rem;margin-top:3rem}.try h2{margin:0 0 .5rem}
-footer>p:first-child{border-top:1px solid var(--line);padding-top:1.5rem}footer{padding-bottom:1.5rem;color:var(--muted);font-size:.9rem}
-@media(max-width:52rem){header .w,.three,.two,.four{grid-template-columns:1fr}.four .card+.card::before{content:"\2193";left:50%;top:-2.3rem}.four{gap:2.6rem}}</style></head><body>
-<nav class="w"><a href="../"><b>M. Arsalan Zaki</b></a><a href="./">Articles</a></nav>
-<header><div class="w"><div><h1>Rules, AI or a person: how to choose</h1><p class="by">M. Arsalan Zaki &middot; December 2026 &middot; The invoice example is made up.</p><p class="hook">I had AI doing a job a simple rule could do.</p></div>
+<meta property="og:title" content="Rules, AI or a person: how to choose"><meta property="og:description" content="A quick way to decide whether a process step needs a rule, AI or a person.">
+<meta property="og:url" content="https://arsalanzaki.com/articles/rules-ai-or-a-person.html">
+<meta property="og:type" content="article"><meta property="og:image" content="https://arsalanzaki.com/assets/share/rules-ai-or-a-person.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Articles by M. Arsalan Zaki" href="/articles/feed.xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600&family=Source+Code+Pro:wght@600&display=swap">
+<link rel="stylesheet" href="/assets/articles.css">
+</head><body>
+<nav class="w"><a href="/"><b>M. Arsalan Zaki</b></a><span><a href="/articles/">Articles</a> &middot; <a href="/articles/feed.xml">RSS</a></span></nav>
+<header><div class="w split"><div>
+
+<h1>Rules, AI or a person: how to choose</h1><p class="by">M. Arsalan Zaki &middot; December 2026 &middot; The invoice example is made up.</p><p class="hook">I had AI doing a job a simple rule could do.</p>
+<p class="chips"><a href="/articles/topics/choosing-the-right-tool.html">Choosing the right tool</a><a href="/articles/topics/process-automation.html">Process automation</a><a href="/articles/topics/human-sign-off.html">Human sign-off</a></p></div>
 <div class="nums"><div><span>Contract rate</span><b>180</b></div><div class="bad"><span>Invoice charged</span><b>240</b></div><p>A rule catches it. A person decides.</p></div></div></header>
-<article>
+<div class="t"><nav class="toc" aria-label="Contents"><b>In this article</b><ul><li><a href="#three-questions">Three questions settle most steps</a></li><li><a href="#one-invoice">One invoice: AI reads, a rule checks, you decide</a></li><li><a href="#four-mistakes">Four mistakes that cost trust</a></li><li><a href="#try-it">Try it on one task this week</a></li></ul></nav></div>
+<article data-pagefind-body data-pagefind-meta="title:Rules, AI or a person: how to choose">
 <div class="t"><p>A monthly spreadsheet update relied on an AI assistant for steps that were really fixed rules. I replaced it with scripts so the result would be repeatable and auditable, added a separate check and tested it against previously approved work.</p>
 <p>So before asking &ldquo;What can AI do here?&rdquo;, ask <strong>&ldquo;What kind of step is this?&rdquo;</strong></p></div>
-<section class="w"><h2>Three questions settle most steps</h2><div class="g three">
+<section class="w"><h2 id="three-questions">Three questions settle most steps</h2><div class="g three">
 <div class="card rule"><span class="k">RULE</span><h3>Same input, same answer?</h3><ul><li>Adding up invoice lines</li><li>Checking a date sits inside a contract period</li><li>Matching a purchase order number</li></ul><p>AI can get these wrong. A rule costs less and is easy to test.</p></div>
 <div class="card ai"><span class="k">AI</span><h3>Messy input, checkable answer?</h3><ul><li>A PDF in a new layout</li><li>An email in someone&rsquo;s own words</li><li>The right clause in a long agreement</li></ul><p><strong>Make it show the page or sentence it used.</strong> If nobody can check quickly, you have only moved the work.</p></div>
 <div class="card person"><span class="k">PERSON</span><h3>Someone must answer for it?</h3><ul><li>Approving a payment</li><li>Accepting an exception</li><li>Deciding what an unclear term means</li></ul><p>Send them the exceptions, with the evidence. If they redo the whole check, the design has failed.</p></div>
 </div></section>
-<section class="w"><h2>One invoice: AI reads, a rule checks, you decide</h2><p>A supplier bills an after-hours call-out at 240. The contract says 180.</p><div class="g four">
+<section class="w"><h2 id="one-invoice">One invoice: AI reads, a rule checks, you decide</h2><p>A supplier bills an after-hours call-out at 240. The contract says 180.</p><div class="g four">
 <div class="card ai"><span class="k">AI</span><h3>Read the invoice</h3><p>Layouts differ between suppliers.</p></div>
 <div class="card ai"><span class="k">AI</span><h3>Find the rate</h3><p>It shows the contract clause it used.</p></div>
 <div class="card rule"><span class="k">RULE</span><h3>Compare</h3><p>180 agreed, 240 charged. Flag it.</p></div>
 <div class="card person"><span class="k">PERSON</span><h3>Decide</h3><p>Query it, or accept a different rate for that night.</p></div>
 </div></section>
-<section class="w"><h2>Four mistakes that cost trust</h2><div class="g two">
+<section class="w"><h2 id="four-mistakes">Four mistakes that cost trust</h2><div class="g two">
 <div class="card "><h3>AI for arithmetic</h3><p>If you can write a formula, write the formula.</p></div>
 <div class="card "><h3>Silent gap filling</h3><p>No rate found should say &ldquo;no rate found&rdquo;.</p></div>
 <div class="card "><h3>Skipping exceptions</h3><p>Agree what happens when a figure is missing or terms conflict.</p></div>
 <div class="card "><h3>No sign-off</h3><p>Record who approved, what they saw and why.</p></div>
 </div></section>
-<div class="t"><div class="try"><h2>Try it on one task this week</h2><p>Write each step on its own line. Next to each, write <em>rule</em>, <em>AI</em> or <em>person</em>. Then test the AI steps on past cases where you already know the answer.</p></div></div>
+<div class="t"><div class="try"><h2 id="try-it">Try it on one task this week</h2><p>Write each step on its own line. Next to each, write <em>rule</em>, <em>AI</em> or <em>person</em>. Then test the AI steps on past cases where you already know the answer.</p></div></div>
+
 </article>
-<footer class="w"><p><em>M. Arsalan Zaki is a Chartered Accountant who automates business processes with AI, rules and human sign-off. Views are my own.</em></p><p>&copy; 2026 M. Arsalan Zaki</p><p><a href="/privacy-website.html">Website privacy</a></p></footer>
+
+
+<section class="t more"><p><a href="/articles/">All articles</a> &middot; <a href="/articles/feed.xml">Follow by RSS</a></p></section>
+
+<footer class="w"><p><em>M. Arsalan Zaki is a Chartered Accountant who automates business processes with AI, rules and human sign-off. Views are my own.</em></p><p>&copy; 2026 M. Arsalan Zaki &middot; <a href="/privacy-website.html">Website privacy</a></p></footer>
 <script src="/assets/analytics.js" defer></script><script src="/assets/reading.js" defer></script>
 </body></html>
