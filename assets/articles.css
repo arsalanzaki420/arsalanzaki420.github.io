@@ -46,3 +46,6 @@ header.play .x{grid-template-columns:1fr 1fr;align-items:center}header.play .int
 .end p{margin-top:1rem}.end b{display:block;font:700 2.8rem var(--display)}.end a{display:inline-block;margin-top:1rem;font-weight:600}
 .lede{font:700 1.15rem/1.4 var(--display);color:var(--person);margin-bottom:.6rem}
 @media(max-width:52rem){header.play .x{grid-template-columns:1fr;gap:1.6rem}#quiz{padding:1.2rem}.pick{grid-template-columns:1fr}}
+.menu span{display:flex;flex-wrap:wrap;gap:1.2rem}.menu a{text-decoration:none}.menu span a{color:var(--muted);font-size:1rem}.menu span a:hover{color:var(--accent);text-decoration:underline}
+.prose ul{padding-left:1.2rem;margin-top:1rem}.prose li{margin-top:.6rem}.prose{padding-top:1rem}
+@media(max-width:30rem){.menu span{gap:.85rem}.menu span a{font-size:.9rem}}
